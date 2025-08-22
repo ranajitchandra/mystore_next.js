@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# MyStore
 
-## Getting Started
+[Live Demo](https://mystore-tau-ashy.vercel.app)
 
-First, run the development server:
+A modern **Next.js 15** simple e-commerce platform with MongoDB, NextAuth.js authentication, Cloudinary image uploads, TailwindCSS styling, and SweetAlert2 alerts. Users can browse products, view details, and authenticated users can add new products.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Features
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### Public
+- Landing Page with:
+  - Navbar
+  - Hero section
+  - Product Highlights
+  - Footer
+- Product List Page (`/products`)
+- Product Details Page (`/products/[id]`)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Authentication
+- Registration (`/register`) and Login (`/login`) using NextAuth.js credentials
+- Protected pages for logged-in users only (`/dashboard/add-product`)
+- SweetAlert2 for alerts and confirmations
 
-## Learn More
+### Product Management
+- Add products with image upload (Cloudinary)
+- Product data stored in **MongoDB**
 
-To learn more about Next.js, take a look at the following resources:
+### UI & Styling
+- TailwindCSS v4 for responsive design
+- Lucide-react icons
+- SweetAlert2 for user-friendly alerts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Tech Stack
 
-## Deploy on Vercel
+- Next.js 15 (App Router)
+- React 19
+- MongoDB (Atlas)
+- NextAuth.js
+- Cloudinary
+- TailwindCSS
+- Lucide-react
+- SweetAlert2
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## ENV
+
+- MONGODB_URI=your-mongodb-connection-string
+- NEXTAUTH_URL=http://localhost:3000
+- NEXTAUTH_SECRET=your-nextauth-secret
+- CLOUDINARY_CLOUD_NAME=your-cloud-name
+- CLOUDINARY_API_KEY=your-cloudinary-api-key
+- CLOUDINARY_API_SECRET=your-cloudinary-api-secret
+
+
