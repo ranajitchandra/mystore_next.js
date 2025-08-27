@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useSession, signOut } from "next-auth/react";
 import Swal from "sweetalert2";
+import ThemeToggle from "./ThemeToggle";
 
 export default function Navbar() {
     const { data: session } = useSession();
@@ -17,7 +18,7 @@ export default function Navbar() {
             cancelButtonText: "Cancel",
         }).then((result) => {
             if (result.isConfirmed) {
-                signOut({ callbackUrl: "/" });
+                signOut({ callbackUrl: "/login" });
             }
         });
     };

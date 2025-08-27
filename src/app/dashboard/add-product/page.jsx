@@ -8,10 +8,11 @@ import Swal from "sweetalert2";
 
 export default function AddProductPage() {
     const { data: session, status } = useSession();
+    const a = useSession();
     const router = useRouter();
     const [form, setForm] = useState({ name: "", description: "", price: "", image: "" });
     const [loading, setLoading] = useState(false);
-
+    
     useEffect(() => {
         if (status === "unauthenticated") router.push("/login");
     }, [status, router]);

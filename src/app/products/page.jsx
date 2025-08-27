@@ -28,7 +28,7 @@ export default function ProductsPage() {
             <h1 className="text-2xl font-bold mb-6">Products</h1>
 
             {products.length === 0 && <p>No products found.</p>}
-
+        
             <div className="grid gap-6 md:grid-cols-3">
                 {products.map((product) => (
                     <div key={product._id} className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition transform hover:-translate-y-1 hover:scale-102">

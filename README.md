@@ -46,7 +46,17 @@ A modern **Next.js 15** simple e-commerce platform with MongoDB, NextAuth.js aut
 
 ---
 
-## ENV
+
+## Setup & Installation
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/ranajitchandra/mystore_next.js
+cd nextapp
+
+npm install
+
+## SETUP ENV
 
 - MONGODB_URI=your-mongodb-connection-string
 - NEXTAUTH_URL=http://localhost:3000
@@ -54,5 +64,19 @@ A modern **Next.js 15** simple e-commerce platform with MongoDB, NextAuth.js aut
 - CLOUDINARY_CLOUD_NAME=your-cloud-name
 - CLOUDINARY_API_KEY=your-cloudinary-api-key
 - CLOUDINARY_API_SECRET=your-cloudinary-api-secret
+
+npm run dev
+
+
+## Routes Summary
+- Route	Access	Description
+
+/	Public	Landing page with hero, highlights, and Navbar
+/products	Public	Product listing page
+/products/[id]	Public	Product details page
+/register	Public	User registration
+/login	Public	User login
+/dashboard/add-product	Protected	Add new product (requires login)
+/dashboard/...	Protected/Admin	Dashboard pages for admin/tutor (if implemented)
 
 
